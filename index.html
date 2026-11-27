@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="PT-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Doçuras Aguilar</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+    <header>
+        <h1>Doçuras Aguilar 🍰</h1>
+        <nav>
+            <a href="#inicio">Início</a>
+            <a href="#produtos">Produtos</a>
+            <a href="#kits">Kits de Festa</a>
+            <a href="#contato">Contato</a>
+        </nav>
+    </header>
+
+    <main>
+        <section id="inicio">
+            <h2>Um mundo de doces e carinho!</h2>
+            <p>Deixe seus momentos ainda mais especiais com nossas delícias.</p>
+            <a href="#produtos">Conheça nossos produtos</a>
+        </section>
+
+        <section id="produtos">
+            <h2>Nossos produtos</h2>
+            <div class="produto">
+                <img src="https://static.itdg.com.br/images/640-400/a373f494abb2c3360b9966f5abe130e2/brigadeiro-.jpg" alt="Brigadeiro">
+                <h3>Brigadeiro tradicional</h3>
+                <p>R$ 3,00</p>
+
+                <div class="produto">
+                    <img src="https://www.sabornamesa.com.br/media/k2/items/cache/0d4be46703e4caec7901c928d2f5e122_XL.jpg" alt="Brigadeiro de Ninho">
+                    <h3>Brigadeiro de Ninho</h3>
+                    <p>Docinho cremoso de leite Ninho.</p>
+                    <span>R$ 3,50</span>
+                </div>
+                
+                <div class="produto">
+                    <img src="https://www.confeiteiradesucesso.com/wp-content/uploads/2021/05/docinhobichodepe3.jpg" alt="Bicho de pé">
+                    <h3>Bicho de pé</h3>
+                    <p>Docinho artesanal de morango.</p>
+                    <span>R$ 3,50</span>
+                </div>
+                <div class="produto">
+                    <img src="https://i.pinimg.com/originals/d5/47/c4/d547c40e75cb17f062b683b88ee422b3.jpg" alt="Bolo de chocolate">
+                    <h3>Bolo de chocolate</h3>
+                    <p>Bolo com recheio cremoso de chocolate.</p>
+                    <span>R$ 65,00</span>
+                </div>
+                
+                <div class="produto">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR98yp7y0VIqgbkt9m01Tr_DxCE7MQMYvmjfWh5pqKtD8NiO1UtHcNLi9w9&s=10" alt="Bolo de Ninho">
+                    <h3>Bolo de Ninho</h3>
+                    <p>Bolo com recheio de leite Ninho.</p>
+                    <span>R$ 70,00</span>
+                </div>
+                
+                <div class="produto">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTJMosVYYJ432bE-AVgKrKlfM3AGmDao4DHwYPJZcDn1xb9sfexzlss6HnO&s=10" alt="Bolo de morango">
+                    <h3>Bolo de morango</h3>
+                    <p>Bolo com recheio de morango.</p>
+                    <span>R$ 75,00</span>
+                </div>
+                
+                <div class="produto">
+                    <img src="https://docepedia.com/_next/image?url=https%3A%2F%2Fadmin.docepedia.com%2Fsite%2Fuploads%2F2022%2F11%2FNaked-Cake-p-768x768-1.jpg&w=1080&q=75" alt="Bolo de frutas">
+                    <h3>Bolo de frutas</h3>
+                    <p>Bolo com recheio de frutas variadas.</p>
+                    <span>R$ 80,00</span>
+                </div>
+                <div class="produto">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQCuWOI3mnFNJcuYv2y5cQBDXSLMHJQj4BGjd4g_rmMjrifhfo1U2tgATc&s=10" alt="Cupcake de chocolate">
+                    <h3>Cupcake de chocolate</h3>
+                    <p>Massa e cobertura de chocolate.</p>
+                    <span>R$ 8,00</span>
+                </div>
+                
+                <div class="produto">
+                    <img src="https://lovefoodfeed.com/wp-content/uploads/2025/10/Vanilla-cupcakes-1200-02.jpg" alt="Cupcake de baunilha">
+                    <h3>Cupcake de baunilha</h3>
+                    <p>Massa de baunilha com cobertura cremosa.</p>
+                    <span>R$ 8,00</span>
+                </div>
+                
+                <div class="produto">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTzVdoYQb4lAAvdjCOccHwJu1Y4fK9wnHRTU3-ubbnicQ&s=10" alt="Cupcake de morango">
+                    <h3>Cupcake de morango</h3>
+                    <p>Cupcake com sabor de morango.</p>
+                    <span>R$ 9,00</span>
+                </div>
+
+
+
+                <section id="produtos">
+                    <h2>Nossos produtos</h2>
+                
+                    <div class="filtros">
+                        <input
+                            type="text"
+                            id="productSearch"
+                            placeholder="Pesquisar um doce..."
+                        >
+                    </div>
+                
+                    <div id="productList" class="lista-produtos"></div>
+                
+                    <p id="emptyMessage" style="display: none;">
+                        Nenhum produto encontrado.
+                    </p>
+                </section>
+                
+
+        <section id="kits">
+            <h2>Kits para sua festa</h2>
+        
+            <div id="listaKits">
+                <div class="produto">
+                    <img src="https://saborecia.com.br/wp-content/uploads/2020/08/kit-festa-bolo-Delicia_final-1080px.jpg" alt="Kit Festa">
+        
+                    <h3>Kit Festa</h3>
+        
+                    <p>Um kit especial com bolo e docinhos para comemorar!</p>
+        
+                    <strong>R$ 120,00</strong>
+                </div>
+            </div>
+        </section>
+
+        <section id="carrinho">
+            <h2>Meu carrinho</h2>
+        
+            <div id="itensCarrinho">
+                <p>Seu carrinho está vazio.</p>
+            </div>
+        
+            <h3>Total: <span id="valorTotal">R$ 0,00</span></h3>
+        
+            <button id="btnFinalizar">
+                Finalizar pedido
+            </button>
+        </section>
+        
+
+    
+
+    <footer>
+        <p>© 2026 Doçuras Aguilar</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+
+</body>
+</html>
